@@ -121,7 +121,7 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get update \
         gettext-base \
         libgd-dev \
         libgeoip-dev \
-        libncurses5-dev \
+        libncurses-dev \
         libperl-dev \
         libreadline-dev \
         libxslt1-dev \
