@@ -1,6 +1,10 @@
 `docker-openresty` Changelog
 ============================
 
+## 1.31.9.1-2 (2026-12-05)
+
+ * Upgrade OpenSSL to 3.5.10 (#318)
+
 ## 1.31.9.1-1 (2026-11-24)
 
  * Build `1.31.9.1` for all supported flavors.
