@@ -214,7 +214,6 @@ RUN microdnf install -y \
         diffutils \
         gcc \
         gd-devel \
-        gzip \
         libxslt-devel \
         make \
         patch \
