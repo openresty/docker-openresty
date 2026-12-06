@@ -1,9 +1,10 @@
 `docker-openresty` Changelog
 ============================
 
-## 1.31.9.1-2 (2026-12-05)
+## 1.31.9.1-2 (2026-12-06)
 
  * Fix `resolute` build by replacing removed `libncurses5-dev` with `libncurses-dev` (#317)
+ * Fix `alma` build by explicitly installing `gzip`
  * Upgrade Alpine to 3.25.0
  * Upgrade OpenSSL to 3.5.10 (#318)
 

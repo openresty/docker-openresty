@@ -137,6 +137,7 @@ RUN microdnf install -y \
         diffutils \
         gcc \
         gd-devel \
+        gzip \
         libxml2-devel \
         libxslt-devel \
         make \
@@ -213,6 +214,7 @@ RUN microdnf install -y \
         diffutils \
         gcc \
         gd-devel \
+        gzip \
         libxslt-devel \
         make \
         patch \
