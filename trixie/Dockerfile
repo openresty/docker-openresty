@@ -12,10 +12,10 @@ LABEL maintainer="Evan Wies <evan@neomantra.net>"
 # OpenResty Debian package variants.
 # For example: "-debug" or "-valgrind"
 ARG RESTY_DEB_FLAVOR=""
-ARG RESTY_DEB_VERSION=""
+ARG RESTY_DEB_VERSION="=1.31.9.1-1~bookworm1"
 ARG RESTY_APT_REPO="https://tcely.github.io/openresty-repo-docker-mirror"
 ARG RESTY_APT_PGP="https://tcely.github.io/openresty-repo-docker-mirror/openresty-mirror.asc"
-ARG RESTY_APT_ARCH="amd64"
+ARG RESTY_APT_ARCH="amd64,arm64"
 ARG RESTY_IMAGE_BASE
 ARG RESTY_IMAGE_TAG
 
