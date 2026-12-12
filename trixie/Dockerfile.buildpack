@@ -45,6 +45,8 @@ RUN wget -qO - ${RESTY_APT_PGP} > /etc/apt/keyrings/openresty-mirror.asc \
         openresty-openssl3${RESTY_DEB_FLAVOR}-dev \
         openresty-pcre2${RESTY_DEB_FLAVOR}-dev \
         openresty-zlib${RESTY_DEB_FLAVOR}-dev \
+    && DEBIAN_FRONTEND=noninteractive apt-get autoremove -y \
+    && rm -rf /var/lib/apt/lists/* /etc/apt/sources.list.d/openresty.list /etc/apt/keyrings/openresty-mirror.asc \
     && mkdir -p /var/run/openresty \
     && ln -sf /dev/stdout /usr/local/openresty${RESTY_DEB_FLAVOR}/nginx/logs/access.log \
     && ln -sf /dev/stderr /usr/local/openresty${RESTY_DEB_FLAVOR}/nginx/logs/error.log
