@@ -169,6 +169,62 @@ jobs:
               RESTY_APT_REPO=https://openresty.org/package/arm64/debian
               RESTY_APT_ARCH=arm64
 
+          # --- Debian Trixie ---
+          - flavor: trixie
+            arch: amd64
+            dockerfile: trixie/Dockerfile
+            platforms: linux/amd64
+            build-args: |
+              RESTY_APT_ARCH=amd64
+          - flavor: trixie
+            arch: arm64
+            dockerfile: trixie/Dockerfile
+            platforms: linux/arm64
+            build-args: |
+              RESTY_APT_ARCH=arm64
+
+          # --- Debian Trixie Buildpack ---
+          - flavor: trixie-buildpack
+            arch: amd64
+            dockerfile: trixie/Dockerfile.buildpack
+            platforms: linux/amd64
+            build-args: |
+              RESTY_APT_ARCH=amd64
+          - flavor: trixie-buildpack
+            arch: arm64
+            dockerfile: trixie/Dockerfile.buildpack
+            platforms: linux/arm64
+            build-args: |
+              RESTY_APT_ARCH=arm64
+
+          # --- Debian Trixie Debug ---
+          - flavor: trixie-debug
+            arch: amd64
+            dockerfile: trixie/Dockerfile.debug
+            platforms: linux/amd64
+            build-args: |
+              RESTY_APT_ARCH=amd64
+          - flavor: trixie-debug
+            arch: arm64
+            dockerfile: trixie/Dockerfile.debug
+            platforms: linux/arm64
+            build-args: |
+              RESTY_APT_ARCH=arm64
+
+          # --- Debian Trixie Valgrind ---
+          - flavor: trixie-valgrind
+            arch: amd64
+            dockerfile: trixie/Dockerfile.valgrind
+            platforms: linux/amd64
+            build-args: |
+              RESTY_APT_ARCH=amd64
+          - flavor: trixie-valgrind
+            arch: arm64
+            dockerfile: trixie/Dockerfile.valgrind
+            platforms: linux/arm64
+            build-args: |
+              RESTY_APT_ARCH=arm64
+
           # --- Ubuntu Jammy ---
           - flavor: jammy
             arch: amd64
